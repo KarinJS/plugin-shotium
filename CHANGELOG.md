@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.9](https://github.com/KarinJS/plugin-shotium/compare/v0.3.8...v0.3.9) (2026-12-03)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** pin Shotium 0.14.0-rc.2 ([8d858df](https://github.com/KarinJS/plugin-shotium/commit/8d858df41e2ba8609054e32ce60e770bde5343b9))
+
 ## [0.3.8](https://github.com/KarinJS/plugin-shotium/compare/v0.3.7...v0.3.8) (2026-11-21)
 
 
